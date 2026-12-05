@@ -89,7 +89,7 @@ Tick each line when you can explain it **without looking**.
 
 ### Stage 1: Chapter 1, Introduction → [[01-chapter-1-review]]
 
-- [ ] ★★★ Definition of an OS, its 3 goals, the 4 components of a computer system
+- [x] ★★★ Definition of an OS, its 3 goals, the 4 components of a computer system
 - [ ] ★★★ Resource allocator vs control program; what the kernel is
 - [ ] ★★★ The boot process step by step, with the MBR's 446 + 64 + 2 bytes
 - [ ] ★★ GRUB's stages; MBR vs GPT; BIOS vs UEFI
