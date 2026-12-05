@@ -5,7 +5,6 @@ dist/
 npm-debug.log*
 .claude/
 
-# Obsidian per-device state (keep app.json and appearance.json)
-notes/.obsidian/workspace*.json
-notes/.obsidian/cache/
+# Obsidian settings and state: local only, the site never reads them
+notes/.obsidian/
 notes/.trash/
