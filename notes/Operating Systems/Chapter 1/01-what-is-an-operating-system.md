@@ -30,16 +30,36 @@ Goals 2 and 3 can pull against each other. Which one wins depends on the point o
 
 The figure on slide 1.6 stacks them like this:
 
-```text
-users        user 1   user 2   user 3   …   user n
-               │        │        │            │
-programs     compiler · assembler · text editor · … · database system
-             (system and application programs)
-                          │
-             operating system
-                          │
-             computer hardware
-```
+<svg viewBox="0 0 700 392" width="100%" style="max-width:700px;display:block;margin:1.25em auto;font-size:13px" role="img" aria-label="Abstract view of the components of a computer system (slide 1.6): users 1 to n at the top, each talking both ways with a program such as a compiler, assembler, text editor or database system. The programs form the system and application programs layer, which sits on the operating system, which sits on the computer hardware." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="os-components-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--text-muted, #777)"/></marker></defs>
+<rect x="50" y="12" width="90" height="46" rx="5" style="fill:var(--code-bg, var(--background-secondary, #f4f4f4));stroke:var(--border-strong, var(--background-modifier-border, #bdbdbd))"/>
+<text x="95" y="40" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c));font-weight:600">user 1</text>
+<rect x="190" y="12" width="90" height="46" rx="5" style="fill:var(--code-bg, var(--background-secondary, #f4f4f4));stroke:var(--border-strong, var(--background-modifier-border, #bdbdbd))"/>
+<text x="235" y="40" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c));font-weight:600">user 2</text>
+<rect x="330" y="12" width="90" height="46" rx="5" style="fill:var(--code-bg, var(--background-secondary, #f4f4f4));stroke:var(--border-strong, var(--background-modifier-border, #bdbdbd))"/>
+<text x="375" y="40" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c));font-weight:600">user 3</text>
+<rect x="570" y="12" width="90" height="46" rx="5" style="fill:var(--code-bg, var(--background-secondary, #f4f4f4));stroke:var(--border-strong, var(--background-modifier-border, #bdbdbd))"/>
+<text x="615" y="40" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c));font-weight:600">user <tspan style="font-style:italic">n</tspan></text>
+<text x="495" y="40" text-anchor="middle" style="fill:var(--text-muted, #777);font-size:16px;font-weight:600">…</text>
+<rect x="30" y="130" width="640" height="160" rx="5" style="fill:var(--code-bg, var(--background-secondary, #f4f4f4));stroke:var(--border-strong, var(--background-modifier-border, #bdbdbd))"/>
+<rect x="150" y="225" width="400" height="105" rx="5" style="fill:var(--bg, var(--background-primary, #fff));stroke:none"/>
+<rect x="150" y="225" width="400" height="105" rx="5" style="fill:var(--accent-soft, rgba(108,153,187,0.14));stroke:var(--accent, #6c99bb)"/>
+<rect x="245" y="275" width="210" height="105" rx="5" style="fill:var(--bg, var(--background-primary, #fff));stroke:none"/>
+<rect x="245" y="275" width="210" height="105" rx="5" style="fill:var(--accent, #6c99bb);fill-opacity:0.38;stroke:var(--accent, #6c99bb)"/>
+<text x="95" y="152" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c))">compiler</text>
+<text x="235" y="152" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c))">assembler</text>
+<text x="375" y="152" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c))">text editor</text>
+<text x="615" y="152" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c))">database</text>
+<text x="615" y="168" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c))">system</text>
+<text x="495" y="152" text-anchor="middle" style="fill:var(--text-muted, #777);font-size:16px;font-weight:600">…</text>
+<text x="350" y="200" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c));font-weight:600">system and application programs</text>
+<text x="350" y="255" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c));font-weight:600">operating system</text>
+<text x="350" y="332" text-anchor="middle" style="fill:var(--text, var(--text-normal, #1c1c1c));font-weight:600">computer hardware</text>
+<path d="M95,60 V128" style="fill:none;stroke:var(--text-muted, #777);stroke-width:1.3" marker-start="url(#os-components-m)" marker-end="url(#os-components-m)"/>
+<path d="M235,60 V128" style="fill:none;stroke:var(--text-muted, #777);stroke-width:1.3" marker-start="url(#os-components-m)" marker-end="url(#os-components-m)"/>
+<path d="M375,60 V128" style="fill:none;stroke:var(--text-muted, #777);stroke-width:1.3" marker-start="url(#os-components-m)" marker-end="url(#os-components-m)"/>
+<path d="M615,60 V128" style="fill:none;stroke:var(--text-muted, #777);stroke-width:1.3" marker-start="url(#os-components-m)" marker-end="url(#os-components-m)"/>
+</svg>
 
 Users talk to programs, and programs reach the hardware **only through the OS**.
 
